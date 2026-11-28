@@ -1,0 +1,18 @@
+{
+  "submission_id": "SUB-001",
+  "scenario": "Happy path: everything valid and consistent",
+  "form": {
+    "company_name": "Sharma Textiles Pvt Ltd",
+    "country": "India",
+    "address": "Plot 14, Industrial Area Phase 2, Panipat, Haryana 132103",
+    "tax_id": "06AABCS1234F1Z7",
+    "bank_name": "HDFC Bank",
+    "account_holder_name": "Sharma Textiles Pvt Ltd",
+    "account_number": "50200098761234",
+    "contact_email": "accounts@sharmatextiles.in"
+  },
+  "documents": {
+    "tax_certificate": "GOODS AND SERVICES TAX - REGISTRATION CERTIFICATE\nLegal Name: SHARMA TEXTILES PRIVATE LIMITED\nGSTIN: 06AABCS1234F1Z7\nAddress: Plot 14, Industrial Area Phase 2, Panipat, Haryana 132103\nStatus: Active",
+    "bank_letter": "HDFC BANK - ACCOUNT CONFIRMATION LETTER\nAccount Holder: Sharma Textiles Private Limited\nAccount Number: 50200098761234\nBranch: Panipat Main\nIFSC: HDFC0000412"
+  }
+}

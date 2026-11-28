@@ -1,0 +1,18 @@
+{
+  "submission_id": "SUB-002",
+  "scenario": "Edge case: bank account holder is a person, not the company",
+  "form": {
+    "company_name": "Nova Packaging Pvt Ltd",
+    "country": "India",
+    "address": "B-22, Sector 63, Noida, Uttar Pradesh 201301",
+    "tax_id": "09AAHCN7788P1Z2",
+    "bank_name": "ICICI Bank",
+    "account_holder_name": "Rajesh Kumar",
+    "account_number": "123401005678",
+    "contact_email": "finance@novapackaging.in"
+  },
+  "documents": {
+    "tax_certificate": "GOODS AND SERVICES TAX - REGISTRATION CERTIFICATE\nLegal Name: NOVA PACKAGING PRIVATE LIMITED\nGSTIN: 09AAHCN7788P1Z2\nAddress: B-22, Sector 63, Noida, Uttar Pradesh 201301\nStatus: Active",
+    "bank_letter": "ICICI BANK - ACCOUNT CONFIRMATION LETTER\nAccount Holder: Rajesh Kumar\nAccount Number: 123401005678\nBranch: Noida Sector 62\nIFSC: ICIC0001234"
+  }
+}

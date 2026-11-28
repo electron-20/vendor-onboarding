@@ -1,0 +1,18 @@
+{
+  "submission_id": "SUB-005",
+  "scenario": "Edge case: wrong document attached as bank letter",
+  "form": {
+    "company_name": "Thames Valley Components Ltd",
+    "country": "UK",
+    "address": "12 Station Road, Reading, RG1 1LG",
+    "tax_id": "GB123456789",
+    "bank_name": "Barclays",
+    "account_holder_name": "Thames Valley Components Ltd",
+    "account_number": "40123456",
+    "contact_email": "ap@thamesvalleycomponents.co.uk"
+  },
+  "documents": {
+    "tax_certificate": "HMRC VAT REGISTRATION CERTIFICATE\nTrading Name: Thames Valley Components Ltd\nVAT Number: GB123456789\nAddress: 12 Station Road, Reading, RG1 1LG",
+    "bank_letter": "THAMES WATER - UTILITY BILL\nCustomer: Thames Valley Components Ltd\nService Address: 12 Station Road, Reading, RG1 1LG\nAmount Due: GBP 184.20\nBilling Period: Oct 2026"
+  }
+}

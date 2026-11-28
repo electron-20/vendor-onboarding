@@ -1,0 +1,18 @@
+{
+  "submission_id": "SUB-004",
+  "scenario": "Edge case: new vendor reuses an existing vendor's bank account",
+  "form": {
+    "company_name": "Zenith Trading Co",
+    "country": "India",
+    "address": "Shop 9, Lajpat Market, Delhi 110024",
+    "tax_id": "07AAJCZ4410Q1Z4",
+    "bank_name": "State Bank of India",
+    "account_holder_name": "Zenith Trading Co",
+    "account_number": "50100234567890",
+    "contact_email": "zenith.trading@gmail.com"
+  },
+  "documents": {
+    "tax_certificate": "GOODS AND SERVICES TAX - REGISTRATION CERTIFICATE\nLegal Name: ZENITH TRADING COMPANY\nGSTIN: 07AAJCZ4410Q1Z4\nAddress: Shop 9, Lajpat Market, Delhi 110024\nStatus: Active",
+    "bank_letter": "STATE BANK OF INDIA - ACCOUNT CONFIRMATION\nAccount Holder: Zenith Trading Co\nAccount Number: 50100234567890\nBranch: Lajpat Nagar"
+  }
+}

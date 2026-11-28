@@ -1,0 +1,18 @@
+{
+  "submission_id": "SUB-003",
+  "scenario": "Edge case: tax ID in SSN format instead of EIN format",
+  "form": {
+    "company_name": "Brightline Logistics LLC",
+    "country": "USA",
+    "address": "410 Market Street, Suite 200, Austin, TX 78701",
+    "tax_id": "123-45-6789",
+    "bank_name": "Chase Bank",
+    "account_holder_name": "Brightline Logistics LLC",
+    "account_number": "887766554433",
+    "contact_email": "billing@brightlinelogistics.com"
+  },
+  "documents": {
+    "tax_certificate": "IRS FORM W-9 (Request for Taxpayer Identification Number)\nName: Brightline Logistics LLC\nTax ID: 123-45-6789\nAddress: 410 Market Street, Suite 200, Austin, TX 78701",
+    "bank_letter": "CHASE BANK - ACCOUNT VERIFICATION\nAccount Holder: Brightline Logistics LLC\nAccount Number: 887766554433\nRouting: 111000614"
+  }
+}
