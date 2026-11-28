@@ -231,7 +231,7 @@ def page_dashboard():
 st.sidebar.markdown("### Vendor Onboarding")
 st.sidebar.caption("Automated vendor verification")
 page = st.sidebar.radio("Navigation", ["Run", "Dashboard"], label_visibility="collapsed")
-use_llm = st.sidebar.toggle("Use LLM (Gemini)", value=os.getenv("USE_LLM", "true").lower() != "false")
+use_llm = st.sidebar.toggle("Use LLM (Gemini)", value=True)
 os.environ["USE_LLM"] = "true" if use_llm else "false"
 st.sidebar.caption("When off, extraction and emails use rule-based fallbacks. Decisions are identical either way.")
 

@@ -3,3 +3,5 @@ venv/
 __pycache__/
 *.pyc
 data/vendor_onboarding.db
+Deploy an app*
+*_files/
